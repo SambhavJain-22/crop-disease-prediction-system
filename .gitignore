@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# Env
+.env
+
+# ML
+*.h5
+*.keras
+
+# VS Code
+.vscode/
